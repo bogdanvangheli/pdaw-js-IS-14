@@ -10,25 +10,33 @@
 
 <body>
     <div class="card">
-        <h2>🌍 Școala Lingvo</h2>
-        <p class="subtitlu">Creează-ți contul</p>
+        <div id="formular">
+            <h2>🌍 Școala Lingvo</h2>
+            <p class="subtitlu">Creează-ți contul</p>
 
-        <div class="inregistrare">
             <label for="email">Email</label>
             <input type="email" id="email">
+            <p class="eroare" id="eroare-email">Emailul trebuie să conțină @</p>
 
             <label for="parola">Parolă</label>
             <input type="password" id="parola">
+            <p class="eroare" id="eroare-parola">Parola trebuie să aibă cel puțin 6 caractere</p>
 
             <label for="parola2">Repetă parola</label>
             <input type="password" id="parola2">
+            <p class="eroare" id="eroare-parola2">Parolele nu coincid</p>
 
             <div class="acord">
                 <input type="checkbox" id="acord">
                 <label for="acord">Sunt de acord cu regulile</label>
             </div>
 
-            <button type="button" id="buton" disabled>Creează contul</button>
+            <button type="button" id="buton">Creează contul</button>
+        </div>
+
+        <div id="rezultat">
+            <h2>✅ Cont creat!</h2>
+            <p id="text-rezultat"></p>
         </div>
     </div>
 

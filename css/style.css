@@ -55,7 +55,26 @@ button {
     padding: 12px;
     border: none;
     border-radius: 8px;
-    background-color: gray;
+    background-color:rgba(0, 0, 0, 0.2);
     color: white;
     cursor: pointer;
+}
+.eroare {
+    display: none;
+    color: #e63946 ;
+    font-size: 13px;
+    margin: -10px 0 12px;
+}
+
+input.invalid {
+    border-color: #e63946 ;
+}
+
+button.activ {
+    background-color: #ac3b61;
+}
+
+#rezultat {
+    display: none;
+    text-align: center;
 }
