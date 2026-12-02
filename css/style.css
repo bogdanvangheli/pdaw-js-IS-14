@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #123c69;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 340px;
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+}
+
+h2 {
+    margin: 0;
+    color: #123c69;
+}
+
+.subtitlu {
+    color: gray;
+    margin-top:4px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.acord {
+    margin-bottom: 18px;
+}
+
+.acord label {
+    display: inline;
+    font-weight: normal;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
