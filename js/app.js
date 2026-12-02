@@ -45,3 +45,41 @@ buton.addEventListener("click", function () {
     verificaParola();
     verificaParola2();
 });
+
+const formular = document.getElementById("formular");
+const rezultat = document.getElementById("rezultat");
+const textRezultat = document.getElementById("text-rezultat");
+
+acord.addEventListener("change", function () {
+    if (acord.checked) {
+        buton.classList.add("activ");
+    } else {
+        buton.classList.remove("activ");
+    }
+});
+
+buton.addEventListener("click", function () {
+    if (!acord.checked) {
+        return;
+    }
+
+    const emailOk = verificaEmail();
+    const parolaOk = verificaParola();
+    const parola2Ok = verificaParola2();
+
+    if (emailOk && parolaOk && parola2Ok) {
+        formular.style.display = "none";
+        textRezultat.textContent = "Contul " + email.value + " e gata. Bine ai venit!";
+        rezultat.style.display = "block";
+    }
+});
+email.addEventListener("input", verificaEmail);
+parola.addEventListener("input", verificaParola);
+parola2.addEventListener("input", verificaParola2);
+
+parola.addEventListener("input", function () {
+    verificaParola();
+    if (parola2.value !== "") {
+        verificaParola2();
+    }
+});
